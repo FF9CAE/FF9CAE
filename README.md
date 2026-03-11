@@ -6,4 +6,6 @@
   
   [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=FF9CAE&layout=compact&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
 
+  [✉️ Email Me](mailto:yourname@proton.me)
+
 </div>
